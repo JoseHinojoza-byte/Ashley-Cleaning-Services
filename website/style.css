@@ -625,3 +625,42 @@ a.info-value:hover { text-decoration: underline; }
   color: #2a3a10;
   margin-top: 4px !important;
 }
+
+/* ===== FOOTER ===== */
+#footer {
+  background: var(--dark-footer);
+  padding: 28px 40px;
+}
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.footer-logo__icon { font-size: 1.2rem; }
+.footer-logo__text {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--green-light);
+}
+.footer-copy {
+  font-size: 0.72rem;
+  color: rgba(255,255,255,0.35);
+}
+.footer-links {
+  display: flex;
+  gap: 22px;
+}
+.footer-links a {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.45);
+  transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--green-light); }
