@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mockup — Cleaning Services by Ashley</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f0f0f0;
+    padding: 20px;
+  }
+
+  .browser-chrome {
+    max-width: 960px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.18);
+    overflow: hidden;
+  }
+
+  .browser-bar {
+    background: #e8e8e8;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid #d0d0d0;
+  }
+  .dot { width: 12px; height: 12px; border-radius: 50%; }
+  .dot.r { background: #ff5f57; }
+  .dot.y { background: #febc2e; }
+  .dot.g { background: #28c840; }
+  .url-bar { flex: 1; background: white; border-radius: 6px; padding: 4px 12px; font-size: 12px; color: #666; margin-left: 8px; }
+
+  /* === SITE STYLES === */
+  :root {
+    --green-dark: #6C8040;
+    --green-light: #C8E04E;
+    --amber: #FFC23E;
+    --charcoal: #404040;
+    --off-white: #f9ffe6;
+  }
+
+  /* NAV */
+  .site-nav {
+    background: white;
+    padding: 14px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid var(--green-light);
+    position: sticky;
+    top: 0;
+  }
+  .site-nav .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .logo-icon {
+    width: 38px;
+    height: 38px;
+    background: var(--green-dark);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+  }
+  .logo-text .top { font-size: 13px; font-weight: 800; color: var(--green-dark); line-height: 1; }
+  .logo-text .script { font-size: 16px; color: var(--green-dark); font-style: italic; line-height: 1.2; }
+  .nav-links { display: flex; gap: 24px; align-items: center; }
+  .nav-links a { font-size: 13px; color: var(--charcoal); text-decoration: none; font-weight: 600; }
+  .nav-cta { background: var(--green-dark); color: white !important; padding: 7px 18px; border-radius: 20px; font-size: 12px !important; }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, var(--green-dark) 0%, #4a5c2a 100%);
+    padding: 60px 40px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+  .hero-left { flex: 1; }
+  .hero-eyebrow { font-size: 11px; color: var(--green-light); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px; }
+  .hero h1 { font-size: 38px; font-weight: 900; color: white; line-height: 1.15; margin-bottom: 14px; }
+  .hero h1 span { color: var(--green-light); }
+  .hero-sub { font-size: 14px; color: rgba(255,255,255,0.8); margin-bottom: 24px; line-height: 1.6; max-width: 380px; }
+  .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn-primary { background: var(--green-light); color: #2a3a10; padding: 12px 24px; border-radius: 25px; font-size: 13px; font-weight: 800; text-decoration: none; }
+  .btn-secondary { border: 2px solid rgba(255,255,255,0.6); color: white; padding: 12px 24px; border-radius: 25px; font-size: 13px; font-weight: 600; text-decoration: none; }
+  .hero-right { flex: 0 0 260px; }
+  .hero-img-box {
+    background: rgba(255,255,255,0.1);
+    border-radius: 16px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.5);
+    font-size: 11px;
+    border: 2px dashed rgba(255,255,255,0.2);
+    gap: 8px;
+  }
+  .hero-img-box .icon { font-size: 36px; }
+  .hero-badges { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+  .badge { background: rgba(255,255,255,0.15); color: white; font-size: 10px; padding: 4px 10px; border-radius: 12px; }
+
+  /* TRUST BAR */
+  .trust-bar {
+    background: var(--green-light);
+    padding: 16px 40px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  .trust-item { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: #2a3a10; }
+
+  /* SECTIONS shared */
+  section { padding: 56px 40px; }
+  .section-label { font-size: 11px; color: var(--green-dark); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; font-weight: 700; }
+  .section-title { font-size: 28px; font-weight: 900; color: var(--charcoal); margin-bottom: 10px; }
+  .section-sub { font-size: 14px; color: #666; margin-bottom: 36px; max-width: 520px; }
+  .accent-line { width: 48px; height: 4px; background: var(--amber); border-radius: 2px; margin-bottom: 32px; }
+
+  /* SERVICES */
+  .services { background: white; }
+  .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .service-card {
+    border: 1.5px solid #e8f0d8;
+    border-radius: 12px;
+    padding: 18px 14px;
+    text-align: center;
+    transition: border-color 0.2s;
+  }
+  .service-card:hover { border-color: var(--green-light); }
+  .service-icon { font-size: 28px; margin-bottom: 8px; }
+  .service-card h4 { font-size: 12px; font-weight: 800; color: var(--charcoal); margin-bottom: 6px; }
+  .service-card p { font-size: 10px; color: #888; line-height: 1.5; }
+
+  /* HOW IT WORKS */
+  .how-it-works { background: var(--off-white); }
+  .steps { display: flex; gap: 0; align-items: flex-start; }
+  .step { flex: 1; text-align: center; padding: 0 16px; position: relative; }
+  .step:not(:last-child)::after {
+    content: '→';
+    position: absolute;
+    right: -10px;
+    top: 28px;
+    font-size: 20px;
+    color: var(--green-light);
+  }
+  .step-num { width: 56px; height: 56px; background: var(--green-dark); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 22px; margin: 0 auto 14px; font-weight: 900; }
+  .step h4 { font-size: 14px; font-weight: 800; color: var(--charcoal); margin-bottom: 6px; }
+  .step p { font-size: 11px; color: #666; line-height: 1.6; }
+
+  /* ABOUT */
+  .about { background: white; display: flex; gap: 50px; align-items: center; }
+  .about-img {
+    flex: 0 0 220px;
+    height: 260px;
+    background: var(--off-white);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    color: #aaa;
+    flex-direction: column;
+    gap: 8px;
+    border: 2px dashed #d8efc0;
+  }
+  .about-img .icon { font-size: 40px; }
+  .about-text { flex: 1; }
+  .about-text blockquote { font-size: 16px; font-style: italic; color: var(--green-dark); border-left: 4px solid var(--green-light); padding-left: 16px; margin-bottom: 20px; line-height: 1.7; }
+  .about-text p { font-size: 13px; color: #555; line-height: 1.8; margin-bottom: 14px; }
+  .about-vals { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px; }
+  .val-chip { background: var(--off-white); border: 1.5px solid var(--green-light); color: var(--green-dark); font-size: 11px; font-weight: 700; padding: 5px 14px; border-radius: 20px; }
+
+  /* TESTIMONIALS */
+  .testimonials { background: var(--off-white); }
+  .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .review-card { background: white; border-radius: 12px; padding: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+  .stars { color: var(--amber); font-size: 14px; margin-bottom: 10px; }
+  .review-card p { font-size: 12px; color: #555; line-height: 1.7; margin-bottom: 14px; font-style: italic; }
+  .reviewer { font-size: 11px; font-weight: 800; color: var(--green-dark); }
+
+  /* SERVICE AREA */
+  .service-area { background: white; }
+  .area-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+  .area-chip { background: var(--off-white); border: 1.5px solid var(--green-light); color: var(--green-dark); font-size: 12px; font-weight: 700; padding: 7px 16px; border-radius: 20px; }
+  .area-note { font-size: 13px; color: #666; }
+  .area-note strong { color: var(--green-dark); }
+
+  /* CONTACT */
+  .contact { background: var(--green-dark); padding: 56px 40px; }
+  .contact .section-label { color: var(--green-light); }
+  .contact .section-title { color: white; }
+  .contact .accent-line { background: var(--amber); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  .contact-form { background: white; border-radius: 16px; padding: 28px; }
+  .contact-form h3 { font-size: 16px; font-weight: 800; color: var(--green-dark); margin-bottom: 18px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+  .form-field { display: flex; flex-direction: column; gap: 4px; }
+  .form-field label { font-size: 10px; font-weight: 700; color: #666; text-transform: uppercase; letter-spacing: 0.5px; }
+  .form-field input, .form-field textarea, .form-field select {
+    border: 1.5px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 12px;
+    color: #444;
+    background: #fafafa;
+  }
+  .form-field textarea { height: 80px; resize: none; }
+  .form-submit { width: 100%; background: var(--green-dark); color: white; border: none; padding: 12px; border-radius: 25px; font-size: 13px; font-weight: 800; cursor: pointer; margin-top: 8px; }
+  .contact-info { color: white; }
+  .contact-info h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; }
+  .contact-info .tagline { font-size: 13px; color: rgba(255,255,255,0.7); margin-bottom: 28px; line-height: 1.6; }
+  .info-item { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+  .info-icon { width: 40px; height: 40px; background: rgba(255,255,255,0.15); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+  .info-label { font-size: 10px; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 1px; }
+  .info-value { font-size: 14px; font-weight: 700; color: white; }
+  .cta-box { background: var(--green-light); border-radius: 12px; padding: 18px; margin-top: 24px; }
+  .cta-box p { font-size: 12px; font-weight: 800; color: #2a3a10; margin-bottom: 8px; }
+  .cta-box .offer { font-size: 20px; font-weight: 900; color: var(--green-dark); }
+
+  /* FOOTER */
+  .site-footer {
+    background: #1e2810;
+    padding: 28px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .footer-logo { font-size: 14px; font-weight: 800; color: var(--green-light); }
+  .footer-copy { font-size: 11px; color: rgba(255,255,255,0.4); }
+  .footer-links { display: flex; gap: 20px; }
+  .footer-links a { font-size: 11px; color: rgba(255,255,255,0.5); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<div class="browser-chrome">
+  <div class="browser-bar">
+    <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
+    <div class="url-bar">cleaningservicebyashley.com</div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="site-nav">
+    <div class="logo">
+      <div class="logo-icon">🌿</div>
+      <div class="logo-text">
+        <div class="top">Cleaning Services</div>
+        <div class="script">by Ashley</div>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#">Services</a>
+      <a href="#">How It Works</a>
+      <a href="#">About</a>
+      <a href="#">Reviews</a>
+      <a href="#">Contact</a>
+      <a href="#" class="nav-cta">Book a Clean</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-left">
+      <div class="hero-eyebrow">✦ Northwest Chicago Suburbs</div>
+      <h1>Your Home,<br/><span>Spotlessly Clean.</span><br/>Your Time, Yours Again.</h1>
+      <p class="hero-sub">Professional, reliable home cleaning services — done with kindness and a can-do attitude. We care for your home as if it were our own.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn-primary">Book a Clean →</a>
+        <a href="#" class="btn-secondary">Get a Free Quote</a>
+      </div>
+      <div class="hero-badges" style="margin-top:20px;">
+        <span class="badge">✅ Insured & Bonded</span>
+        <span class="badge">🌱 Eco-Friendly Products</span>
+        <span class="badge">⭐ 5-Star Rated</span>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-img-box">
+        <div class="icon">🏠</div>
+        <div>Hero photo of<br/>clean home / Ashley</div>
+        <div style="font-size:9px; opacity:0.6;">(from logos-guide imagery)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="trust-item">⭐ 5-Star Rated</div>
+    <div class="trust-item">🌱 Eco-Friendly Products</div>
+    <div class="trust-item">✅ Fully Insured & Bonded</div>
+    <div class="trust-item">🏠 100+ Homes Served</div>
+    <div class="trust-item">❤️ Family-Friendly Approach</div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-label">What We Offer</div>
+    <div class="section-title">Cleaning Services For Every Need</div>
+    <p class="section-sub">From regular upkeep to one-time deep cleans — we handle it all so you can focus on what matters most.</p>
+    <div class="accent-line"></div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🏠</div>
+        <h4>Standard Cleaning</h4>
+        <p>Weekly, bi-weekly, or monthly recurring service tailored to your home.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">✨</div>
+        <h4>Deep Cleaning</h4>
+        <p>Top-to-bottom intensive clean — baseboards, inside appliances, and more.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📦</div>
+        <h4>Move In / Move Out</h4>
+        <p>Full clean for vacant homes before or after a move. Spotless & stress-free.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🛎️</div>
+        <h4>Airbnb Cleaning</h4>
+        <p>Fast, reliable turnaround cleaning between guest stays.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔨</div>
+        <h4>Post-Construction</h4>
+        <p>Dust, debris, and residue removal after renovations or construction.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏢</div>
+        <h4>Office / Commercial</h4>
+        <p>Cleaning services for small businesses and office spaces.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🧺</div>
+        <h4>Laundry & Linen</h4>
+        <p>Washing, drying, and folding add-on included with any service.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🪟</div>
+        <h4>Window Cleaning</h4>
+        <p>Interior window washing add-on for a crystal-clear finish.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works">
+    <div style="text-align:center; margin-bottom:40px;">
+      <div class="section-label" style="text-align:center;">Simple Process</div>
+      <div class="section-title" style="text-align:center;">How It Works</div>
+      <div class="accent-line" style="margin:10px auto 0;"></div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h4>Book Your Clean</h4>
+        <p>Fill out our quick contact form or call us. Tell us your home size and what you need — we'll take it from there.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h4>We Come to You</h4>
+        <p>Ashley and her team arrive on time with all supplies. We clean thoroughly, carefully, and with a smile.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h4>Enjoy Your Home</h4>
+        <p>Come home to a spotless, fresh space. Spend your time on what matters — we've got the cleaning handled.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-img">
+      <div class="icon">👤</div>
+      <div>Photo of Ashley</div>
+      <div style="font-size:9px; opacity:0.6;">(placeholder)</div>
+    </div>
+    <div class="about-text">
+      <div class="section-label">Meet Ashley</div>
+      <div class="section-title">We Care For Your Home<br/>Like It's Our Own</div>
+      <div class="accent-line"></div>
+      <blockquote>"A clean home by Ashley makes you feel good."</blockquote>
+      <p>Hi, I'm Ashley! I started Cleaning Services by Ashley because I believe everyone deserves to come home to a clean, welcoming space — without the stress. With a positive attitude and a friendly touch, I work hard to leave every home fresh and spotless.</p>
+      <p>My team is pre-screened, fully insured, and trained to care for your home with the same attention to detail I'd give my own. We use eco-friendly products that are safe for kids, pets, and the planet.</p>
+      <div class="about-vals">
+        <span class="val-chip">🌱 Eco-Friendly</span>
+        <span class="val-chip">✅ Insured & Bonded</span>
+        <span class="val-chip">❤️ Family-Friendly</span>
+        <span class="val-chip">⭐ 5-Star Service</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="reviews">
+    <div style="text-align:center; margin-bottom:40px;">
+      <div class="section-label" style="text-align:center;">Happy Clients</div>
+      <div class="section-title" style="text-align:center;">What Our Customers Say</div>
+      <div class="accent-line" style="margin:10px auto 0;"></div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"I've never seen my kitchen so clean! Ashley is thorough, friendly, and always on time. I won't use anyone else."</p>
+        <div class="reviewer">— Sarah M., Streamwood</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"We hired Ashley for a move-out clean and she exceeded every expectation. Our landlord was blown away. Highly recommend!"</p>
+        <div class="reviewer">— James &amp; Linda K., Bartlett</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Reliable, professional, and leaves our home smelling amazing. It's such a relief to come home every other Friday to a spotless house."</p>
+        <div class="reviewer">— Maria T., Hanover Park</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREA -->
+  <section class="service-area" id="area">
+    <div class="section-label">Where We Work</div>
+    <div class="section-title">Serving the Northwest Chicago Suburbs</div>
+    <p class="section-sub">We proudly serve homes and businesses across the following communities:</p>
+    <div class="accent-line"></div>
+    <div class="area-grid">
+      <span class="area-chip">📍 Streamwood, IL</span>
+      <span class="area-chip">📍 Bartlett, IL</span>
+      <span class="area-chip">📍 Hanover Park, IL</span>
+      <span class="area-chip">📍 Elgin, IL</span>
+      <span class="area-chip">📍 Schaumburg, IL</span>
+      <span class="area-chip">📍 Hoffman Estates, IL</span>
+      <span class="area-chip">📍 Carol Stream, IL</span>
+      <span class="area-chip">📍 Bloomingdale, IL</span>
+    </div>
+    <p class="area-note">Not sure if we cover your area? <strong>Just ask!</strong> We're always expanding our service zone.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-label">Get In Touch</div>
+    <div class="section-title" style="color:white;">Ready for a Cleaner Home?</div>
+    <div class="accent-line"></div>
+    <div class="contact-grid">
+      <div class="contact-form">
+        <h3>📋 Request a Free Quote</h3>
+        <div class="form-row">
+          <div class="form-field">
+            <label>First Name</label>
+            <input type="text" placeholder="Jane">
+          </div>
+          <div class="form-field">
+            <label>Last Name</label>
+            <input type="text" placeholder="Smith">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label>Email</label>
+            <input type="email" placeholder="jane@email.com">
+          </div>
+          <div class="form-field">
+            <label>Phone</label>
+            <input type="tel" placeholder="(847) 000-0000">
+          </div>
+        </div>
+        <div class="form-field" style="margin-bottom:12px;">
+          <label>Service Needed</label>
+          <select>
+            <option>Standard / Regular Cleaning</option>
+            <option>Deep Cleaning</option>
+            <option>Move In / Move Out</option>
+            <option>Airbnb Cleaning</option>
+            <option>Post-Construction</option>
+            <option>Office / Commercial</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-field" style="margin-bottom:12px;">
+          <label>Message</label>
+          <textarea placeholder="Tell us about your home and any special requests..."></textarea>
+        </div>
+        <button class="form-submit">Send Message →</button>
+      </div>
+      <div class="contact-info">
+        <h3>Let's Talk</h3>
+        <p class="tagline">We'd love to hear from you! Reach out by phone, email, or fill out the form and we'll get back to you within 24 hours.</p>
+        <div class="info-item">
+          <div class="info-icon">📞</div>
+          <div>
+            <div class="info-label">Phone</div>
+            <div class="info-value">(847) 309-9402</div>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">✉️</div>
+          <div>
+            <div class="info-label">Email</div>
+            <div class="info-value">hello@cleaningbyashley.com</div>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div>
+            <div class="info-label">Service Area</div>
+            <div class="info-value">Northwest Chicago Suburbs</div>
+          </div>
+        </div>
+        <div class="cta-box">
+          <p>🎉 First-time client special:</p>
+          <div class="offer">$30 OFF</div>
+          <div style="font-size:11px; color:#2a3a10; margin-top:4px;">your first cleaning — mention this when you book!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-logo">🌿 Cleaning Services by Ashley</div>
+    <div class="footer-copy">© 2025 Cleaning Services by Ashley · Northwest Chicago Suburbs · All rights reserved</div>
+    <div class="footer-links">
+      <a href="#">Services</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>

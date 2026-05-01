@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git -C \"f:/Blaztly/Ashley Cleaning Services\" show 245c4b6 -- website/index.html)"
+    ]
+  }
+}

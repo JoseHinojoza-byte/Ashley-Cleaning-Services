@@ -1,0 +1,121 @@
+<h2>Proposed page sections — does this flow feel right?</h2>
+<p class="subtitle">This is the full one-page layout from top to bottom. Click any section to deselect it if you don't want it, or tell me in the terminal if you'd like to reorder or add anything.</p>
+
+<div style="display: flex; gap: 24px; align-items: flex-start; flex-wrap: wrap;">
+
+  <!-- Page flow -->
+  <div style="flex: 1; min-width: 280px;">
+    <div class="options" data-multiselect id="sections">
+
+      <div class="option selected" data-choice="nav" onclick="toggleSelect(this)" style="padding: 10px 14px;">
+        <div class="letter" style="font-size:12px; width:28px; height:28px;">1</div>
+        <div class="content">
+          <h3 style="font-size:14px; margin:0;">Navigation Bar</h3>
+          <p style="font-size:11px; margin:2px 0 0;">Logo + smooth-scroll links (Services, About, Contact)</p>
+        </div>
+      </div>
+
+      <div class="option selected" data-choice="hero" onclick="toggleSelect(this)" style="padding: 10px 14px;">
+        <div class="letter" style="font-size:12px; width:28px; height:28px;">2</div>
+        <div class="content">
+          <h3 style="font-size:14px; margin:0;">Hero Section</h3>
+          <p style="font-size:11px; margin:2px 0 0;">Headline, tagline, two CTAs (Book Now + Get a Quote), trust badges</p>
+        </div>
+      </div>
+
+      <div class="option selected" data-choice="trust" onclick="toggleSelect(this)" style="padding: 10px 14px;">
+        <div class="letter" style="font-size:12px; width:28px; height:28px;">3</div>
+        <div class="content">
+          <h3 style="font-size:14px; margin:0;">Trust Bar</h3>
+          <p style="font-size:11px; margin:2px 0 0;">Quick stats — ⭐ 5-Star Rated · 🌱 Eco-Friendly · ✅ Insured · 🏠 100+ Homes Served</p>
+        </div>
+      </div>
+
+      <div class="option selected" data-choice="services" onclick="toggleSelect(this)" style="padding: 10px 14px;">
+        <div class="letter" style="font-size:12px; width:28px; height:28px;">4</div>
+        <div class="content">
+          <h3 style="font-size:14px; margin:0;">Services</h3>
+          <p style="font-size:11px; margin:2px 0 0;">8 service cards in a responsive grid (Standard, Deep, Move In/Out, Airbnb, Post-Construction, Office, Laundry, Windows)</p>
+        </div>
+      </div>
+
+      <div class="option selected" data-choice="howitworks" onclick="toggleSelect(this)" style="padding: 10px 14px;">
+        <div class="letter" style="font-size:12px; width:28px; height:28px;">5</div>
+        <div class="content">
+          <h3 style="font-size:14px; margin:0;">How It Works</h3>
+          <p style="font-size:11px; margin:2px 0 0;">3-step process — Book → We Clean → You Relax. Simple and reassuring.</p>
+        </div>
+      </div>
+
+      <div class="option selected" data-choice="about" onclick="toggleSelect(this)" style="padding: 10px 14px;">
+        <div class="letter" style="font-size:12px; width:28px; height:28px;">6</div>
+        <div class="content">
+          <h3 style="font-size:14px; margin:0;">About Ashley</h3>
+          <p style="font-size:11px; margin:2px 0 0;">Personal story, values, photo of Ashley, mission statement</p>
+        </div>
+      </div>
+
+      <div class="option selected" data-choice="testimonials" onclick="toggleSelect(this)" style="padding: 10px 14px;">
+        <div class="letter" style="font-size:12px; width:28px; height:28px;">7</div>
+        <div class="content">
+          <h3 style="font-size:14px; margin:0;">Testimonials</h3>
+          <p style="font-size:11px; margin:2px 0 0;">3–4 customer reviews in a card layout with star ratings</p>
+        </div>
+      </div>
+
+      <div class="option selected" data-choice="area" onclick="toggleSelect(this)" style="padding: 10px 14px;">
+        <div class="letter" style="font-size:12px; width:28px; height:28px;">8</div>
+        <div class="content">
+          <h3 style="font-size:14px; margin:0;">Service Area</h3>
+          <p style="font-size:11px; margin:2px 0 0;">List of cities/neighborhoods served, with a friendly CTA if unsure</p>
+        </div>
+      </div>
+
+      <div class="option selected" data-choice="contact" onclick="toggleSelect(this)" style="padding: 10px 14px;">
+        <div class="letter" style="font-size:12px; width:28px; height:28px;">9</div>
+        <div class="content">
+          <h3 style="font-size:14px; margin:0;">Contact</h3>
+          <p style="font-size:11px; margin:2px 0 0;">Contact form (name, email, phone, message) + phone, email, social links displayed side-by-side</p>
+        </div>
+      </div>
+
+      <div class="option selected" data-choice="footer" onclick="toggleSelect(this)" style="padding: 10px 14px;">
+        <div class="letter" style="font-size:12px; width:28px; height:28px;">10</div>
+        <div class="content">
+          <h3 style="font-size:14px; margin:0;">Footer</h3>
+          <p style="font-size:11px; margin:2px 0 0;">Logo, copyright, quick links, social icons</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Visual page sketch -->
+  <div style="flex: 0 0 200px;">
+    <div class="mockup">
+      <div class="mockup-header">Page Preview</div>
+      <div class="mockup-body" style="padding: 8px; display: flex; flex-direction: column; gap: 4px; font-size: 9px;">
+        <div style="background:#6C8040; color:white; padding:4px 8px; border-radius:3px; font-weight:600;">📍 Nav Bar</div>
+        <div style="background:#C8E04E; padding:10px 8px; border-radius:3px; text-align:center; font-weight:700; color:#2a3a10;">🌟 HERO<br/><span style="font-size:8px; font-weight:400;">Headline + CTA</span></div>
+        <div style="background:#f0f7e0; padding:4px 8px; border-radius:3px; text-align:center; color:#555;">✦ Trust Bar</div>
+        <div style="background:#fff; border:1px solid #dde; padding:6px 8px; border-radius:3px; color:#444;">⬛⬛⬛ Services<br/><span style="font-size:8px;">⬛⬛⬛ 8 cards</span></div>
+        <div style="background:#f9ffe6; padding:4px 8px; border-radius:3px; color:#444;">① ② ③ How It Works</div>
+        <div style="background:#fff; border:1px solid #dde; padding:4px 8px; border-radius:3px; color:#444;">👤 About Ashley</div>
+        <div style="background:#f0f7e0; padding:4px 8px; border-radius:3px; color:#444;">⭐⭐⭐ Testimonials</div>
+        <div style="background:#fff; border:1px solid #dde; padding:4px 8px; border-radius:3px; color:#444;">📍 Service Area</div>
+        <div style="background:#6C8040; color:white; padding:6px 8px; border-radius:3px;">📬 Contact Form<br/><span style="font-size:8px; opacity:0.8;">+ Contact Info</span></div>
+        <div style="background:#2a3a10; color:#adc860; padding:3px 8px; border-radius:3px; font-size:8px;">Footer</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+// Pre-select all on load
+window.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('.option').forEach(function(el) {
+    el.classList.add('selected');
+  });
+});
+</script>
