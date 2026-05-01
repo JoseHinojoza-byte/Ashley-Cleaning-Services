@@ -11,7 +11,34 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <nav id="navbar"><!-- Task 2 --></nav>
+  <nav id="navbar">
+  <div class="nav-inner container">
+    <a href="#hero" class="nav-logo">
+      <div class="nav-logo__icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L2 9h3v11h5v-6h4v6h5V9h3L12 2z" fill="#fff"/>
+          <circle cx="17" cy="6" r="3" fill="#C8E04E"/>
+          <path d="M15 5c1-2 3-2 4-1" stroke="#fff" stroke-width="0.8" fill="none"/>
+        </svg>
+      </div>
+      <div class="nav-logo__text">
+        <span class="nav-logo__top">Cleaning Services</span>
+        <span class="nav-logo__script">by Ashley</span>
+      </div>
+    </a>
+    <button class="nav-hamburger" id="navToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="nav-links__cta">Book a Clean</a>
+    </div>
+  </div>
+</nav>
   <main>
     <section id="hero"><!-- Task 3 --></section>
     <div id="trust-bar"><!-- Task 4 --></div>
