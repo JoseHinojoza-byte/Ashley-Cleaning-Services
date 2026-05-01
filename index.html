@@ -220,7 +220,93 @@
     <p class="area-note">Not sure if we cover your area? <strong>Just ask!</strong> We&rsquo;re always expanding.</p>
   </div>
 </section>
-    <section id="contact"><!-- Task 8 --></section>
+    <section id="contact">
+  <div class="container">
+    <p class="section-label">Get In Touch</p>
+    <h2 style="color:#fff;">Ready for a Cleaner Home?</h2>
+    <div class="accent-line"></div>
+    <div class="contact-grid">
+
+      <div class="contact-form-card">
+        <h3>Request a Free Quote</h3>
+        <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact" />
+          <p class="visually-hidden"><label>Don&rsquo;t fill this out: <input name="bot-field" /></label></p>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="first-name">First Name</label>
+              <input type="text" id="first-name" name="first-name" placeholder="Jane" required />
+            </div>
+            <div class="form-field">
+              <label for="last-name">Last Name</label>
+              <input type="text" id="last-name" name="last-name" placeholder="Smith" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="jane@email.com" required />
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="(847) 000-0000" />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service">
+              <option value="">Select a service...</option>
+              <option>Standard / Regular Cleaning</option>
+              <option>Deep Cleaning</option>
+              <option>Move In / Move Out</option>
+              <option>Airbnb Cleaning</option>
+              <option>Post-Construction Cleaning</option>
+              <option>Office / Commercial Cleaning</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us about your home and any special requests..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send Message &rarr;</button>
+        </form>
+      </div>
+
+      <div class="contact-info">
+        <h3>Let&rsquo;s Talk</h3>
+        <p class="contact-info__tagline">We&rsquo;d love to hear from you! Reach out by phone or fill out the form — we&rsquo;ll get back to you within 24 hours.</p>
+        <div class="info-item">
+          <div class="info-icon">&#128222;</div>
+          <div>
+            <div class="info-label">Phone</div>
+            <a href="tel:+18473099402" class="info-value">(847) 309-9402</a>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">&#9993;</div>
+          <div>
+            <div class="info-label">Email</div>
+            <div class="info-value">hello@cleaningbyashley.com</div>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">&#128205;</div>
+          <div>
+            <div class="info-label">Service Area</div>
+            <div class="info-value">Northwest Chicago Suburbs</div>
+          </div>
+        </div>
+        <div class="promo-box">
+          <p>&#127881; First-time client special:</p>
+          <div class="promo-box__offer">$30 OFF</div>
+          <p class="promo-box__note">your first cleaning — mention this when you book!</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
   </main>
   <footer id="footer"><!-- Task 9 --></footer>
   <script src="script.js"></script>
