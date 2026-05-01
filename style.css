@@ -670,6 +670,7 @@ a.info-value:hover { text-decoration: underline; }
   color: rgba(255,255,255,0.45);
   transition: color 0.2s;
 }
+.footer-links a:hover { color: var(--green-light); }
 
 /* ===== RESPONSIVE ===== */
 
@@ -750,4 +751,3 @@ a.info-value:hover { text-decoration: underline; }
 
   #footer { padding: 24px 18px; }
 }
-.footer-links a:hover { color: var(--green-light); }
